@@ -10,17 +10,28 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.PantryExpiryTracker">
+        android:theme="@style/Theme.PantyExpiryTrackerTest">
+
+        <!-- Launcher = View Pantry (MainActivity) -->
         <activity
             android:name=".MainActivity"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Add / Edit item screen -->
+        <activity
+            android:name=".AddEditItemActivity"
+            android:exported="false" />
+
+        <!-- Stub activities (tabs will close immediately until implemented later) -->
+        <activity android:name=".ExpiringActivity" android:exported="false" />
+        <activity android:name=".ShoppingListActivity" android:exported="false" />
+        <activity android:name=".CategoriesActivity" android:exported="false" />
+
     </application>
 
 </manifest>

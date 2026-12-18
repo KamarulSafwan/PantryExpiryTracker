@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">PantryExpiryTracker</string>
+    <string name="app_name">PantyExpiryTrackerTest</string>
+    <string-array name="storage_options">
+        <item>Fridge</item>
+        <item>Freezer</item>
+        <item>Pantry</item>
+    </string-array>
 </resources>

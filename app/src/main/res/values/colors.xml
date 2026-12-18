@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pink_primary">#EC407A</color>
+    <color name="pink_dark">#AD1457</color>
+    <color name="pink_light">#F8BBD0</color>
+    <color name="pink_bg">#FFF3F7</color>
+    <color name="berry">#D81B60</color>
+    <color name="text_dark">#4A2133</color>
+    <color name="text_muted">#8E6677</color>
+    <color name="expired">#E53935</color>
+    <color name="soon">#FB8C00</color>
+    <color name="fresh">#43A047</color>
 </resources>
